@@ -2,9 +2,8 @@ Welcome to the osm-seed wiki!
 
 Here you will find some complementary guides on how to configure your osm-seed instance. These functionalities a are based on the [openstreetmap-website - CONFIGURE.md](https://github.com/openstreetmap/openstreetmap-website/blob/master/CONFIGURE.md)
 
-## Giving Administrator/Moderator Permissions on the container
+## Accessing to the docker container
 
-From: https://github.com/openstreetmap/openstreetmap-website/blob/master/CONFIGURE.md#giving-administratormoderator-permissions
 
 ### Access to the local docker container:
 
@@ -15,7 +14,7 @@ From: https://github.com/openstreetmap/openstreetmap-website/blob/master/CONFIGU
 
 
 
-### Access to the local kubernetes cluster:
+### Access to kubernetes cluster container:
 
 ```
   $ gcloud container clusters get-credentials <cluster name>
@@ -23,5 +22,8 @@ From: https://github.com/openstreetmap/openstreetmap-website/blob/master/CONFIGU
   $ kubectl exec -it <web container name> -- /bin/bash
   $ kubectl exec -it shell-demo -- /bin/bash
 ```
-
+Once in the container you can execute the commands
+ 
+- [#giving-administratormoderator-permissions](https://github.com/openstreetmap/openstreetmap-website/blob/master/CONFIGURE.md#giving-administratormoderator-permissions) 
+- [#managing-users](https://github.com/openstreetmap/openstreetmap-website/blob/master/CONFIGURE.md#managing-users)
 
