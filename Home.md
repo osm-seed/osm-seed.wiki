@@ -20,7 +20,6 @@ Here you will find some complementary guides on how to configure your osm-seed i
   $ gcloud container clusters get-credentials <cluster name>
   $ kubectl get pods
   $ kubectl exec -it <web container name> -- /bin/bash
-  $ kubectl exec -it shell-demo -- /bin/bash
 ```
 Once in the container you can execute the commands
  
