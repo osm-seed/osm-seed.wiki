@@ -9,7 +9,8 @@ From: https://github.com/openstreetmap/openstreetmap-website/blob/master/CONFIGU
 ### Access to the local docker container:
 
 ```
-
+  $ docker ps
+  $ docker exec -it osm-seed_web_1 bash
 ```
 
 
